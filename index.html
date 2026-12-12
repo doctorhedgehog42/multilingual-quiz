@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GimeneQuiz — Multilingual Family Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">?</span>
+        <div>
+          <h1 id="app-title" class="brand-title">FamilyQuiz</h1>
+          <p id="app-subtitle" class="brand-subtitle">Multilingual Family Game Night</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Main navigation">
+        <button id="tab-play" class="nav-tab is-active" type="button" data-i18n="navPlay">Play</button>
+        <button id="tab-studio" class="nav-tab" type="button" data-i18n="navStudio">Quiz Studio</button>
+      </nav>
+
+      <div class="topbar-controls">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en">🇬🇧 EN</button>
+          <button type="button" class="lang-btn" data-lang="lv">🇱🇻 LV</button>
+          <button type="button" class="lang-btn" data-lang="both" data-i18n="langBoth">EN + LV</button>
+        </div>
+        <button id="btn-sound" class="icon-btn" type="button" aria-pressed="true" title="Toggle sound">
+          🔊
+        </button>
+      </div>
+    </header>
+
+    <!-- Main View Container -->
+    <main id="main-view" class="main-view"></main>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="i18n.js"></script>
+  <script src="audio.js"></script>
+  <script src="quizzes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
